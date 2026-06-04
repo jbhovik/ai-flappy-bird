@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="title">Flappy Bird</h1>
+      </header>
+      <main class="main">
+        <div class="canvas-wrap">
+          <canvas id="game" width="400" height="600" aria-label="Game canvas"></canvas>
+          <div id="overlay" class="overlay" hidden>
+            <div class="overlay-inner">
+              <p id="overlay-title" class="overlay-title"></p>
+              <p id="overlay-sub" class="overlay-sub"></p>
+              <div class="overlay-actions">
+                <button type="button" id="btn-start" class="btn primary">Start</button>
+                <button type="button" id="btn-continue" class="btn" hidden>Continue</button>
+                <button type="button" id="btn-retry" class="btn" hidden>Retry</button>
+                <button type="button" id="btn-save" class="btn" hidden>Save game</button>
+                <button type="button" id="btn-resume" class="btn primary" hidden>Resume</button>
+                <button type="button" id="btn-menu" class="btn" hidden>Main menu</button>
+                <button type="button" id="btn-new" class="btn" hidden>New game</button>
+              </div>
+              <p id="hint" class="hint"></p>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar">
+          <p class="meta">
+            <span>High score: <strong id="high-score">0</strong></span>
+            <span class="sep">·</span>
+            <span>Score: <strong id="score">0</strong></span>
+          </p>
+          <button type="button" id="btn-save-inline" class="btn small" hidden>
+            Save game
+          </button>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
